@@ -1,0 +1,25 @@
+# Lean build output and downloaded dependencies
+.lake/
+
+# The archives of the release `certificates` and the files that Certificates/unpack.py writes from them
+Certificates/archives/
+LeanCode/T30/Certificates/
+LeanCode/T30/**/*.bin
+LeanCode/T30/**/*.wild
+LeanCode/T30/**/*.q
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local files
+__pycache__/
+*.pyc
+.DS_Store

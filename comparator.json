@@ -1,0 +1,34 @@
+{
+  "challenge_module": "Showcase",
+  "solution_module": "Showcase_WithProofs",
+  "theorem_names": [
+    "Thomson30Points.thomson_30_points"
+  ],
+  "definition_names": [
+    "Thomson30Points.Point",
+    "Thomson30Points.IsConfiguration",
+    "Thomson30Points.E",
+    "Thomson30Points.Congruent",
+    "Thomson30Points.IsUniqueMinimizer",
+    "Thomson30Points.direction",
+    "Thomson30Points.halfTurn",
+    "Thomson30Points.X",
+    "Thomson30Points.IsEquilibrium",
+    "Thomson30Points.t₁",
+    "Thomson30Points.IsReferencePoint",
+    "Thomson30Points.IsSymmetry",
+    "Thomson30Points.HasSymmetryGroupD2",
+    "Thomson30Points.edges",
+    "Thomson30Points.triangles",
+    "Thomson30Points.IsFace",
+    "Thomson30Points.IsPolyhedron",
+    "Thomson30Points.t₀",
+    "Thomson30Points.E₀"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,35 @@
+name = "Thomson30"
+version = "0.1.0"
+defaultTargets = ["Showcase", "Showcase_WithProofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+# The statement of the main theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase"
+
+# The same statement with its proof, which imports the libraries below.
+[[lean_lib]]
+name = "Showcase_WithProofs"
+
+# The reader of the data files of the certificates. It only proposes declarations;
+# the kernel checks every one of them and every statement about the data.
+[[lean_lib]]
+name = "T30Reader"
+srcDir = "LeanCode"
+globs = ["T30Reader"]
+precompileModules = true
+
+# The theorem for 30 points.
+[[lean_lib]]
+name = "T30"
+srcDir = "LeanCode"
+globs = ["T30.+"]
+moreLeanArgs = ["-j1", "-s65536"]
+
+[lean_lib.leanOptions]
+linter.all = false
+Elab.async = false
